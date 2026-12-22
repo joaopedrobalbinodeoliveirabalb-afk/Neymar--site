@@ -160,6 +160,18 @@ body{background:var(--bg);background-image:radial-gradient(ellipse at 80% 0%,#28
  .shootingScene.kick-left .shooterBall,.shootingScene.kick-center .shooterBall,.shootingScene.kick-right .shooterBall{animation:none}
 }
 
+
+/* Correção visual do mascote: postura ereta, camisa visível e bola à frente */
+.miniNey{width:112px;height:150px;bottom:0;z-index:4}
+.miniNey svg{overflow:visible}
+.miniNey .kick-leg{transform-box:fill-box;transform-origin:12% 12%}
+.shooterBall{left:68%;bottom:4px;z-index:6}
+@media(max-width:760px){
+ .shootingScene{padding-bottom:140px}
+ .miniNey{width:108px;height:146px;bottom:0}
+ .shooterBall{left:68%;bottom:4px}
+}
+
 </style></head>
 <body>
 <header class="nav"><div class="wrap navin"><a class="brand" href="#">NEY<span>MAR</span> JR.</a><button class="menu" id="menu" aria-label="Abrir menu">☰</button><nav class="links" id="links"><a href="#historia">HISTÓRIA</a><a href="#carreira">CARREIRA</a><a href="#selecao">SELEÇÃO</a><a href="#galeria">GALERIA</a><a href="#jogue">JOGUE</a></nav></div></header>
@@ -172,25 +184,24 @@ body{background:var(--bg);background-image:radial-gradient(ellipse at 80% 0%,#28
 <section class="section" id="galeria" style="background:#08172b"><div class="wrap"><div class="sectionHead reveal"><div><div class="eyebrow">Dentro das quatro linhas</div><h2>Galeria de momentos</h2></div><p>Fotos de diferentes fases da trajetória de Neymar.</p></div><div class="gallery reveal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Brasil_vs_Serbia_WC2022.jpg" alt="Neymar pela seleção" loading="lazy"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Neymar%20Santos%202011.jpg" alt="Neymar no Santos" loading="lazy"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Neymar_-_FC_Barcelona_-_2015.jpg" alt="Neymar no Barcelona" loading="lazy"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Neymar%20PSG.jpg" alt="Neymar no PSG" loading="lazy"><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800" alt="Estádio de futebol" loading="lazy"></div></div></section>
 <section class="section" id="jogue"><div class="wrap"><div class="sectionHead reveal"><div><div class="eyebrow">Hora da diversão</div><h2>Você conhece<br>o Neymar?</h2></div><p>Responda ao quiz e tente acertar todas. Depois, escolha o canto para bater o pênalti!</p></div><div class="playground reveal"><div class="quiz"><div class="tag">Quiz rápido</div><h3 id="question">Em qual clube Neymar foi revelado?</h3><div id="answers"><button data-answer="0">Barcelona</button><button data-answer="1">Santos</button><button data-answer="2">PSG</button></div><div class="result" id="quizResult">Pergunta 1 de 3</div></div><div class="kick"><div class="tag">Desafio de pênaltis</div><h3>Decida a cobrança</h3><div class="penaltyGame"><div class="scoreboard"><div><div class="scoreMeta">Gols marcados</div><div class="scoreNum" id="kickScore">0 <span style="color:#7890ae;font-size:20px">/ 5</span></div></div><div style="text-align:right"><div class="scoreMeta">Cobrança</div><strong id="kickRound">1 de 5</strong></div></div><div class="shootingScene" id="shootingScene"><div class="goalArea" id="goalArea"><div class="keeper" id="keeper">🧤</div></div><div class="miniNey" role="img" aria-label="Mascote de futebol em estilo cartoon inspirado no visual de Neymar"><svg viewBox="0 0 180 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mascote cartoon original inspirado no visual da referência">
 <ellipse cx="91" cy="211" rx="39" ry="5" fill="#00100a" opacity=".3"/>
-<!-- corpo em moletom esportivo -->
-<!-- camisa amarela da Seleção Brasileira, com acabamento verde -->
-<path d="M52 151Q66 139 91 140Q119 139 135 154L151 205Q92 220 31 205Z" fill="#f8d51b" stroke="#182b16" stroke-width="5" stroke-linejoin="round"/>
-<path d="M60 155Q82 172 110 155L124 205Q89 214 52 205Z" fill="#ffdf25" stroke="#d0a90e" stroke-width="2.5"/>
-<path d="M70 143Q91 155 113 143L105 158Q91 166 77 158Z" fill="#168447" stroke="#123b24" stroke-width="3" stroke-linejoin="round"/>
-<path d="M49 153 34 177 48 188 62 166M132 153 148 177 134 188 119 166" fill="#168447" stroke="#123b24" stroke-width="3" stroke-linejoin="round"/>
-<path d="M72 169 91 189 110 169" fill="none" stroke="#168447" stroke-width="4" stroke-linecap="round"/>
-<!-- escudo verde e amarelo inspirado no uniforme da Seleção -->
-<path d="M111 163 127 168 125 184Q119 193 111 196Q103 191 101 184L99 168Z" fill="#168447" stroke="#f7f0c2" stroke-width="2"/>
-<path d="m112 169 8 5-8 10-8-10Z" fill="#f7d51b"/>
-<circle cx="112" cy="176" r="3.5" fill="#2458a6"/>
-<text x="89" y="203" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="900" fill="#168447">10</text>
-<!-- pernas -->
-<path d="M62 198 56 211 76 214 86 204m20-6 12 12 19 0-7-13" fill="#0756a8" stroke="#183653" stroke-width="4" stroke-linejoin="round"/>
-<path d="M54 208 77 210 81 217H49Q46 213 54 208Zm63 0 21 1 8 8h-31l-5-5Z" fill="#fff" stroke="#26384a" stroke-width="3" stroke-linejoin="round"/>
-<!-- braços cruzados -->
-<path d="M48 159Q31 163 27 181L53 198 69 186 87 197 104 184 78 163Z" fill="#8c4527" stroke="#24140f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M119 158Q142 161 151 181L128 200 108 187 91 197 77 185 101 163Z" fill="#71351f" stroke="#24140f" stroke-width="5" stroke-linejoin="round"/>
-<path d="M47 182 73 194m62-12-28 13" stroke="#a75a35" stroke-width="5" stroke-linecap="round"/>
+<!-- pernas separadas em posição natural de jogador -->
+<path d="M65 190 59 207 53 213 75 216 87 201 87 188Z" fill="#0756a8" stroke="#183653" stroke-width="4" stroke-linejoin="round"/>
+<g class="kick-leg">
+ <path d="M98 188 103 205 116 211 130 214 135 207 118 195 116 184Z" fill="#0756a8" stroke="#183653" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M113 207 135 208 143 216 111 218 106 213Z" fill="#fff" stroke="#26384a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<path d="M48 207 73 210 78 217H47Q42 214 48 207Z" fill="#fff" stroke="#26384a" stroke-width="3" stroke-linejoin="round"/>
+<!-- camisa amarela da Seleção, corpo livre e número visível -->
+<path d="M59 143Q72 137 91 139Q112 137 126 147L137 193Q92 205 43 193L50 153Z" fill="#f8d51b" stroke="#182b16" stroke-width="5" stroke-linejoin="round"/>
+<path d="M69 142Q91 153 113 142L106 156Q91 163 77 156Z" fill="#168447" stroke="#123b24" stroke-width="3" stroke-linejoin="round"/>
+<path d="M50 151 36 174 43 185 60 166M126 149 143 172 136 185 119 164" fill="#168447" stroke="#123b24" stroke-width="3" stroke-linejoin="round"/>
+<path d="M57 158 49 190M124 157l8 33" stroke="#f4e9a1" stroke-width="3" opacity=".8"/>
+<path d="M111 160 126 164 124 179Q118 187 111 190Q104 185 102 179L100 164Z" fill="#168447" stroke="#fff2bd" stroke-width="2"/>
+<path d="m112 166 8 4-8 10-8-10Z" fill="#f7d51b"/><circle cx="112" cy="172" r="3" fill="#2458a6"/>
+<text x="85" y="188" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="900" fill="#168447">10</text>
+<!-- braços abaixados ao lado do corpo, sem cruzar a camisa -->
+<path d="M49 151Q39 151 35 163L29 185Q28 193 37 195Q44 194 47 183L58 166Z" fill="#d98750" stroke="#24140f" stroke-width="4" stroke-linejoin="round"/>
+<path d="M128 148Q139 149 144 162L151 183Q153 192 144 195Q137 195 134 184L119 164Z" fill="#d98750" stroke="#24140f" stroke-width="4" stroke-linejoin="round"/>
 <!-- pescoço -->
 <path d="M70 133h43v30H70Z" fill="#b96e43" stroke="#4a281c" stroke-width="3"/>
 <!-- orelhas e brincos -->
