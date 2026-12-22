@@ -35,6 +35,61 @@
 .restartKick{display:none;width:100%;margin-top:8px;background:linear-gradient(100deg,#0875ee,#21b9ff);border:0;border-radius:7px;padding:12px;color:#00152d;font-weight:900;cursor:pointer}
 @media(max-width:760px){.goalArea{height:180px;margin:24px 8px 0 86px}.playground{padding:18px}.kickChoices button{font-size:12px}}.footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.footerin{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.reveal{opacity:0;transform:translateY(22px);transition:.7s}.reveal.show{opacity:1;transform:none}.disclaimer{font-size:11px;color:#8295b1;margin-top:20px}
 @media(max-width:760px){.links{display:none;position:absolute;top:72px;left:0;right:0;background:#07172d;padding:20px;flex-direction:column}.links.open{display:flex}.menu{display:block}.hero{padding-top:115px;min-height:auto}.heroGrid,.split,.playground{grid-template-columns:1fr}.heroPhoto{height:350px;max-width:480px}.stats{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr}.section{padding:65px 0}.sectionHead{display:block}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:170px 140px}.gallery img:first-child{grid-row:span 2}.featureImg{height:300px}.hero:after{font-size:260px}.footerin{display:block}}
+
+/* ===== IDENTIDADE NEYMAR JR. — FUTEBOL ARTE ===== */
+:root{--bg:#0c110d;--panel:#171e17;--blue:#e8ca24;--cyan:#f5d93d;--white:#f7f5ec;--muted:#b4b9a8;--line:#ffffff20}
+body{background:var(--bg);background-image:radial-gradient(ellipse at 80% 0%,#285b3028,transparent 38%);color:var(--white)}
+.nav{background:#090e0beF;border-bottom:1px solid #e8ca2440}
+.brand{font-size:30px;letter-spacing:1.5px}.brand span{color:#e8ca24}
+.links a:hover{color:#f5d93d}
+.hero{min-height:720px;background:radial-gradient(ellipse at 76% 45%,#d7b91b25,transparent 32%),linear-gradient(115deg,#0b100c 0%,#142719 58%,#1d3a25 100%)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(120deg,transparent 0 80px,#ffffff05 81px 83px);pointer-events:none}
+.hero:after{color:#f3d52b0b;right:2%;bottom:-145px}
+.eyebrow,.tag{color:#f0d42e}
+.hero h1{letter-spacing:-1px;text-shadow:0 8px 35px #0008}
+.hero h1 span{color:#f0d42e}
+.hero p{color:#d1d7c9}
+.heroPhoto{height:510px;border:2px solid #e8ca2480;border-radius:5px;transform:none;box-shadow:0 25px 85px #000b}
+.heroPhoto:before{content:"10";position:absolute;z-index:1;top:12px;right:20px;font:900 100px/.8 "Barlow Condensed";color:#f3d52b;text-shadow:0 4px 20px #0008}
+.heroPhoto:after{left:18px;bottom:18px;color:#fff;font-size:54px}
+.btn{border-radius:3px;border-color:#ffffff55}
+.btn.primary{background:#f0d42e;color:#11170e;box-shadow:0 7px 25px #d5b91d30}
+.btn.primary:hover{background:#ffe85b}
+.stats{background:#e8ca24;border-color:#e8ca24}
+.stat{background:#121a12}
+.stat strong{color:#f0d42e}
+.stat small{color:#c5cbbd}
+.section{position:relative}
+.section:nth-of-type(even){background:#111a13}
+.sectionHead h2,.featureText h2{letter-spacing:-.5px}
+.card{background:#171e17;border:1px solid #ffffff20;border-radius:5px}
+.card:hover{border-color:#e8ca24;box-shadow:0 18px 45px #0005}
+.card img{filter:saturate(1.08)}
+.card h3{color:#fff}
+.event{background:#171e17;border-radius:4px;border-left:3px solid #e8ca24}
+.event:before{background:#f0d42e;box-shadow:0 0 18px #f0d42e}
+.event b{color:#f0d42e}
+.featureImg{border:1px solid #e8ca2455;border-radius:5px}
+.gallery img{border-radius:4px}
+.playground{background:linear-gradient(130deg,#182b1a,#0b140e);border:1px solid #e8ca2455;border-radius:5px}
+.quiz button,.kick button{background:#1b2d1d;border-color:#ffffff2b;border-radius:3px}
+.quiz button:hover,.kick button:hover{border-color:#f0d42e}
+.penaltyGame{background:linear-gradient(180deg,#1b3923,#102317);border-color:#e8ca2455;border-radius:5px}
+.scoreNum{color:#f0d42e}
+.goalArea{background:repeating-linear-gradient(90deg,#ffffff10 0 1px,transparent 1px 28px),repeating-linear-gradient(0deg,#ffffff10 0 1px,transparent 1px 28px),linear-gradient(#246b3b,#174b2b);border-color:#f5f2e8}
+.kickChoices button{background:#e8ca24;color:#10160f;border:0;border-radius:3px}
+.kickChoices button:hover{background:#ffe85b}
+.gameMessage{color:#f0d42e}
+.restartKick{background:#f0d42e;color:#10160f;border-radius:3px}
+.footer{background:#080d09;border-color:#e8ca2433}
+.disclaimer{color:#929b8d}
+@media(max-width:760px){
+ .hero{background:radial-gradient(ellipse at 70% 35%,#d7b91b20,transparent 40%),linear-gradient(150deg,#0b100c,#17301e)}
+ .heroPhoto{height:360px}
+ .heroPhoto:before{font-size:76px}
+ .section{padding-block:60px}
+}
+
 </style></head>
 <body>
 <header class="nav"><div class="wrap navin"><a class="brand" href="#">NEY<span>MAR</span> JR.</a><button class="menu" id="menu" aria-label="Abrir menu">☰</button><nav class="links" id="links"><a href="#historia">HISTÓRIA</a><a href="#carreira">CARREIRA</a><a href="#selecao">SELEÇÃO</a><a href="#galeria">GALERIA</a><a href="#jogue">JOGUE</a></nav></div></header>
