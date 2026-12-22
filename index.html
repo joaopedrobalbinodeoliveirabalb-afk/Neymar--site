@@ -120,10 +120,15 @@ body{background:var(--bg);background-image:radial-gradient(ellipse at 80% 0%,#28
  .shootingScene.kick-right .shooterBall{left:78%}
 }
 
-/* Correção: bola no gramado, separada do corpo do personagem */
+/* Mascote: rosto amigável e alinhado abaixo da linha do gol */
+.shootingScene{padding-bottom:140px}
+.miniNey{width:96px;height:132px;bottom:0;z-index:4}
 .shooterBall{left:65%;bottom:4px;z-index:6}
-.miniNey{width:100px;height:142px}
-@media(max-width:760px){.shooterBall{left:65%;bottom:3px}.miniNey{width:88px;height:126px}}
+@media(max-width:760px){
+ .shootingScene{padding-bottom:126px}
+ .miniNey{width:88px;height:126px;bottom:0}
+ .shooterBall{left:65%;bottom:3px}
+}
 </style></head>
 <body>
 <header class="nav"><div class="wrap navin"><a class="brand" href="#">NEY<span>MAR</span> JR.</a><button class="menu" id="menu" aria-label="Abrir menu">☰</button><nav class="links" id="links"><a href="#historia">HISTÓRIA</a><a href="#carreira">CARREIRA</a><a href="#selecao">SELEÇÃO</a><a href="#galeria">GALERIA</a><a href="#jogue">JOGUE</a></nav></div></header>
@@ -134,46 +139,43 @@ body{background:var(--bg);background-image:radial-gradient(ellipse at 80% 0%,#28
 <section class="section" id="carreira" style="background:#08172b"><div class="wrap"><div class="sectionHead reveal"><div><div class="eyebrow">Linha do tempo</div><h2>Capítulos da<br>carreira</h2></div><p>Uma seleção de momentos importantes em clubes e competições. Os números e títulos podem mudar ao longo da carreira.</p></div><div class="timeline"><div class="event reveal"><b>2009</b><h3>Estreia profissional pelo Santos</h3><p>Começa a ganhar espaço no futebol profissional e rapidamente se torna um dos destaques do time.</p></div><div class="event reveal"><b>2011</b><h3>Libertadores com o Santos</h3><p>Participa da campanha que leva o clube ao título continental.</p></div><div class="event reveal"><b>2013</b><h3>Chegada ao Barcelona</h3><p>Inicia sua trajetória no futebol europeu.</p></div><div class="event reveal"><b>2015</b><h3>Tríplice coroa europeia</h3><p>Conquista Champions League, Campeonato Espanhol e Copa do Rei na mesma temporada.</p></div><div class="event reveal"><b>2017</b><h3>Paris Saint-Germain</h3><p>Começa uma nova etapa no futebol francês.</p></div><div class="event reveal"><b>2023</b><h3>Al-Hilal</h3><p>É anunciado pelo clube saudita e inicia uma nova experiência no futebol.</p></div></div></div></section>
 <section class="section" id="selecao"><div class="wrap split"><div class="featureImg reveal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Brasil_vs_Serbia_WC2022.jpg" alt="Neymar com a seleção brasileira" loading="lazy"></div><div class="featureText reveal"><div class="eyebrow">Amarelinha</div><h2>O Brasil<br>em campo</h2><p>Neymar estreou pela seleção principal em 2010. Entre seus momentos mais marcantes estão a conquista da Copa das Confederações de 2013 e a medalha de ouro nos Jogos Olímpicos Rio 2016.</p><p>Em 2023, tornou-se o maior artilheiro da seleção brasileira masculina segundo a contagem reconhecida pela FIFA.</p><a class="btn primary" href="#galeria">VER MOMENTOS ↘</a></div></div></section>
 <section class="section" id="galeria" style="background:#08172b"><div class="wrap"><div class="sectionHead reveal"><div><div class="eyebrow">Dentro das quatro linhas</div><h2>Galeria de momentos</h2></div><p>Fotos de diferentes fases da trajetória de Neymar.</p></div><div class="gallery reveal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Brasil_vs_Serbia_WC2022.jpg" alt="Neymar pela seleção" loading="lazy"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Neymar%20Santos%202011.jpg" alt="Neymar no Santos" loading="lazy"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Neymar_-_FC_Barcelona_-_2015.jpg" alt="Neymar no Barcelona" loading="lazy"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Neymar%20PSG.jpg" alt="Neymar no PSG" loading="lazy"><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800" alt="Estádio de futebol" loading="lazy"></div></div></section>
-<section class="section" id="jogue"><div class="wrap"><div class="sectionHead reveal"><div><div class="eyebrow">Hora da diversão</div><h2>Você conhece<br>o Neymar?</h2></div><p>Responda ao quiz e tente acertar todas. Depois, escolha o canto para bater o pênalti!</p></div><div class="playground reveal"><div class="quiz"><div class="tag">Quiz rápido</div><h3 id="question">Em qual clube Neymar foi revelado?</h3><div id="answers"><button data-answer="0">Barcelona</button><button data-answer="1">Santos</button><button data-answer="2">PSG</button></div><div class="result" id="quizResult">Pergunta 1 de 3</div></div><div class="kick"><div class="tag">Desafio de pênaltis</div><h3>Decida a cobrança</h3><div class="penaltyGame"><div class="scoreboard"><div><div class="scoreMeta">Gols marcados</div><div class="scoreNum" id="kickScore">0 <span style="color:#7890ae;font-size:20px">/ 5</span></div></div><div style="text-align:right"><div class="scoreMeta">Cobrança</div><strong id="kickRound">1 de 5</strong></div></div><div class="shootingScene" id="shootingScene"><div class="goalArea" id="goalArea"><div class="keeper" id="keeper">🧤</div></div><div class="miniNey" role="img" aria-label="Mascote de futebol em estilo cartoon inspirado no visual de Neymar"><svg viewBox="0 0 140 190" xmlns="http://www.w3.org/2000/svg">
-<ellipse cx="70" cy="182" rx="39" ry="5" fill="#00100a" opacity=".5"/>
+<section class="section" id="jogue"><div class="wrap"><div class="sectionHead reveal"><div><div class="eyebrow">Hora da diversão</div><h2>Você conhece<br>o Neymar?</h2></div><p>Responda ao quiz e tente acertar todas. Depois, escolha o canto para bater o pênalti!</p></div><div class="playground reveal"><div class="quiz"><div class="tag">Quiz rápido</div><h3 id="question">Em qual clube Neymar foi revelado?</h3><div id="answers"><button data-answer="0">Barcelona</button><button data-answer="1">Santos</button><button data-answer="2">PSG</button></div><div class="result" id="quizResult">Pergunta 1 de 3</div></div><div class="kick"><div class="tag">Desafio de pênaltis</div><h3>Decida a cobrança</h3><div class="penaltyGame"><div class="scoreboard"><div><div class="scoreMeta">Gols marcados</div><div class="scoreNum" id="kickScore">0 <span style="color:#7890ae;font-size:20px">/ 5</span></div></div><div style="text-align:right"><div class="scoreMeta">Cobrança</div><strong id="kickRound">1 de 5</strong></div></div><div class="shootingScene" id="shootingScene"><div class="goalArea" id="goalArea"><div class="keeper" id="keeper">🧤</div></div><div class="miniNey" role="img" aria-label="Mascote de futebol em estilo cartoon inspirado no visual de Neymar"><svg viewBox="0 0 140 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mascote cartoon inspirado em Neymar">
+<ellipse cx="70" cy="183" rx="35" ry="5" fill="#00100a" opacity=".28"/>
 <!-- pernas e chuteiras -->
-<path d="M52 139 47 163 38 173 59 178 69 164 70 140Z" fill="#0756a8" stroke="#102d55" stroke-width="3"/>
-<path d="M78 139 83 163 97 172 101 179 79 180 68 166 66 140Z" fill="#0756a8" stroke="#102d55" stroke-width="3"/>
-<path d="m37 170 23 4 5 7H31q-5-5 6-11Zm58 0 14 8q5 5-2 7H81l-4-9Z" fill="#fff" stroke="#17385d" stroke-width="2.5"/>
-<!-- braços -->
-<path d="M43 91q-11-5-15 8l-8 24 12 7 18-25Zm54 0q11-5 15 8l8 24-12 7-18-25Z" fill="#b96c3d" stroke="#40251c" stroke-width="3"/>
+<path d="M53 139 49 164 41 174 62 178 70 164 70 140Z" fill="#0756a8" stroke="#12365a" stroke-width="3"/>
+<path d="M82 139 86 164 98 174 103 178 81 180 69 165 68 140Z" fill="#0756a8" stroke="#12365a" stroke-width="3"/>
+<path d="M39 171 62 174 66 180H32Q30 176 39 171Zm58 1 13 6q5 4-1 6H82l-3-8Z" fill="#fff" stroke="#183653" stroke-width="2.5" stroke-linejoin="round"/>
 <!-- camisa -->
-<path d="M44 84q26-18 52 0l9 60q-34 14-70 0Z" fill="#ffdc00" stroke="#1d5b31" stroke-width="4"/>
-<path d="M44 91 32 111l11 7 10-18m43-9 12 20-11 8-10-19" fill="#13823c" stroke="#16542f" stroke-width="3"/>
-<path d="M54 96h32v37H54Z" fill="#ffdc00"/>
-<text x="70" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="900" fill="#13823c">10</text>
-<path d="M57 84q13 10 26 0" fill="none" stroke="#fff4a0" stroke-width="4"/>
+<path d="M48 83Q70 72 92 83L102 143Q70 153 38 143Z" fill="#ffdc19" stroke="#236039" stroke-width="4"/>
+<path d="M48 88 35 107l11 8 12-18m34-9 14 19-11 8-12-19" fill="#168443" stroke="#236039" stroke-width="3"/>
+<path d="M57 96h26v36H57Z" fill="#ffdc19"/>
+<text x="70" y="127" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="900" fill="#168443">10</text>
+<!-- braços em posição natural -->
+<path d="M43 91Q33 91 30 104l-5 19 10 5 15-25m47-12q10 0 13 13l5 19-10 5-15-25" fill="#bd754d" stroke="#75412d" stroke-width="3" stroke-linejoin="round"/>
 <!-- pescoço -->
-<path d="M57 70h27v23H57Z" fill="#a95e36"/>
-<!-- rosto grande estilo caricatura -->
-<path d="M35 37Q39 14 69 13q31 0 37 28l-3 40q-8 24-34 24-27 0-35-25Z" fill="#c77a4b" stroke="#2a1712" stroke-width="4"/>
-<!-- orelhas e brincos -->
-<path d="M37 58q-17-8-14 12 3 14 17 13m64-25q17-8 14 12-3 14-17 13" fill="#c77a4b" stroke="#2a1712" stroke-width="4"/>
-<circle cx="31" cy="87" r="4" fill="#ddd"/><circle cx="109" cy="87" r="4" fill="#ddd"/>
-<!-- cabelo cacheado volumoso -->
-<path d="M31 54Q16 48 21 31q2-13 17-14Q40 1 57 8q10-11 22-2 15-7 23 8 17-1 20 17 9 15-4 28l-8-12-8-6-7 9-9-12-10 10-9-11-10 11-10-5-7 15Z" fill="#32150e" stroke="#100b09" stroke-width="5" stroke-linejoin="round"/>
-<path d="M106 18q16 1 19 17l-8 19-9-8 7-12-12-7Z" fill="#ffdf22" stroke="#17100a" stroke-width="4"/>
-<path d="M112 34 127 47m-18-2 14 12" stroke="#ffdf22" stroke-width="5" stroke-linecap="round"/>
-<path d="M29 42q-9 12-4 23m12-44q-4 8 1 13m15-22q-2 8 5 12m14-16q7 1 9 8m10-5q8 3 8 11" fill="none" stroke="#542719" stroke-width="5" stroke-linecap="round"/>
-<!-- sobrancelhas -->
-<path d="M42 54q13-11 26-1" fill="none" stroke="#28130e" stroke-width="8" stroke-linecap="round"/>
-<path d="M78 54q12-10 23-1" fill="none" stroke="#28130e" stroke-width="8" stroke-linecap="round"/>
-<!-- olho aberto e olho piscando -->
-<path d="M45 66q10-9 20 0l-2 11q-10 7-18-1Z" fill="#fff" stroke="#20130f" stroke-width="3"/>
-<ellipse cx="56" cy="70" rx="6" ry="7" fill="#6a692e"/><ellipse cx="57" cy="71" rx="2.5" ry="4" fill="#111"/>
-<path d="M79 70q12-12 23-2" fill="none" stroke="#20130f" stroke-width="6" stroke-linecap="round"/>
-<!-- nariz -->
-<path d="M70 69q-5 11 2 14" fill="none" stroke="#8b4b31" stroke-width="3" stroke-linecap="round"/>
-<!-- barba e boca aberta caricata -->
-<path d="M37 89q12 12 29 7 18 7 35-8l-5 20q-12 18-31 17-20-2-28-21Z" fill="#4a2418" stroke="#28130f" stroke-width="3"/>
-<path d="M49 94q19 9 41-1l-5 15q-17 9-29-1Z" fill="#f4f0e8" stroke="#1b1110" stroke-width="3"/>
-<path d="M58 106q13-7 28 1l-3 17q-13 13-24-1Z" fill="#d92d43" stroke="#251010" stroke-width="3"/>
-<path d="M62 110q10-4 19 0" stroke="#f47b86" stroke-width="3" stroke-linecap="round"/>
+<path d="M59 73h22v18H59Z" fill="#bd754d"/>
+<!-- rosto -->
+<path d="M37 42Q39 18 69 17Q100 17 104 44L101 76Q96 99 70 101Q44 99 38 76Z" fill="#c98259" stroke="#593522" stroke-width="3.5"/>
+<path d="M39 59Q26 51 26 66Q27 79 40 81m62-22q13-8 13 7-1 13-14 15" fill="#c98259" stroke="#593522" stroke-width="3.5"/>
+<!-- cabelo cacheado, volume controlado -->
+<path d="M34 55Q23 48 27 34Q28 22 41 20Q43 7 56 12Q66 1 77 10Q91 4 98 17Q112 17 114 31Q119 43 107 57L101 47 94 40 86 48 78 38 69 47 60 38 51 47 43 42Z" fill="#321910" stroke="#1a100d" stroke-width="4" stroke-linejoin="round"/>
+<path d="M38 26q-5 7 1 13m14-25q-2 8 5 12m15-12q7 2 8 9m13-5q8 4 7 12m10-2q6 5 2 12" fill="none" stroke="#563022" stroke-width="4" stroke-linecap="round"/>
+<!-- faixa dourada discreta -->
+<path d="M101 25q11 2 14 13l-5 17-9-5 5-12-9-5Z" fill="#f3d52b" stroke="#392516" stroke-width="3"/>
+<path d="m106 39 13 8m-15 1 11 7" stroke="#f3d52b" stroke-width="4" stroke-linecap="round"/>
+<!-- sobrancelhas e olhos simétricos -->
+<path d="M43 57q10-7 20-1m16 0q10-6 19 1" fill="none" stroke="#382017" stroke-width="4.5" stroke-linecap="round"/>
+<ellipse cx="54" cy="68" rx="8" ry="9" fill="#fff" stroke="#382017" stroke-width="2.5"/>
+<ellipse cx="87" cy="68" rx="8" ry="9" fill="#fff" stroke="#382017" stroke-width="2.5"/>
+<circle cx="56" cy="69" r="4" fill="#34241a"/><circle cx="85" cy="69" r="4" fill="#34241a"/>
+<circle cx="57" cy="67" r="1.5" fill="#fff"/><circle cx="86" cy="67" r="1.5" fill="#fff"/>
+<!-- nariz e sorriso simpático -->
+<path d="M70 69q-4 9 2 11" fill="none" stroke="#995b3e" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M54 85q16 12 32 0" fill="none" stroke="#6b3028" stroke-width="4" stroke-linecap="round"/>
+<path d="M60 88q10 5 20 0" fill="none" stroke="#fff1df" stroke-width="2.5" stroke-linecap="round"/>
+<!-- barba curta e bem definida -->
+<path d="M42 82q2 13 12 18 16 9 32 0 10-6 12-18" fill="none" stroke="#43251b" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+<circle cx="35" cy="88" r="2.8" fill="#f3d52b"/>
 </svg></div><div class="shooterBall" id="shooterBall">⚽</div></div><div class="kickChoices" id="kickChoices"><button data-kick="left">↖ ESQUERDA</button><button data-kick="center">↑ CENTRO</button><button data-kick="right">DIREITA ↗</button></div><div class="gameMessage" id="kickResult">Escolha o canto e tente marcar!</div><button class="restartKick" id="restartKick">JOGAR DE NOVO</button></div></div></div></div></section>
 </main>
 <footer class="footer"><div class="wrap footerin"><span>NEYMAR JR. — EXPERIÊNCIA DE FÃ</span><span>Site independente, sem vínculo oficial com o atleta.</span></div><div class="wrap disclaimer">Conteúdo informativo. Estatísticas e informações podem ser atualizadas. Créditos das fotos: Jimmy Baikovicius (Santos), Alex Fau (Barcelona), Antoine Dellenbach (PSG) e Tasnim News Agency / Hossein Zohrevand (Brasil x Sérvia), via Wikimedia Commons. Foto Al-Hilal: Meghdad Madadi / Tasnim News Agency.</div></footer>
