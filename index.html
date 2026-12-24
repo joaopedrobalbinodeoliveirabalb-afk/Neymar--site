@@ -39,7 +39,7 @@ function resetGame(){round=1;goals=0;locked=false;scoreEl.textContent='0 / 5';ro
 function shoot(direction){const goalkeeper=['left','center','right'][Math.floor(Math.random()*3)];return{goalkeeper,scored:direction!==goalkeeper}}
 choices.addEventListener('click',e=>{const btn=e.target.closest('[data-kick]');if(!btn||locked||round>5)return;locked=true;const direction=btn.dataset.kick;choices.querySelectorAll('button').forEach(b=>b.disabled=true);result.textContent='Preparando a cobrança...';scene.className='scene';void scene.offsetWidth;setTimeout(()=>{const shot=shoot(direction);scene.className='scene kick-'+direction;goal.className='goal dive-'+shot.goalkeeper;if(shot.scored)goals++;scoreEl.textContent=goals+' / 5';result.textContent=shot.scored?'⚽ GOOOOOL! A bola entrou!':'🧤 DEFENDEU! O goleiro pegou!';setTimeout(()=>{if(round===5){roundEl.textContent='Finalizado';if(goals>best){best=goals;try{localStorage.setItem('neyModernBest',String(best))}catch(e){}bestEl.textContent=best+'/5';result.textContent='🏆 Novo recorde! Você marcou '+goals+' de 5!'}else result.textContent='Fim de jogo! Você marcou '+goals+' de 5.';restart.style.display='block'}else{round++;roundEl.textContent=round+' de 5';result.textContent='Próxima cobrança: escolha um canto!';scene.className='scene';goal.className='goal';choices.querySelectorAll('button').forEach(b=>b.disabled=false);locked=false}},1000)},350)});restart.addEventListener('click',resetGame);
 <video controls playsinline preload="metadata" width="100%">
-  <source src="abertura_neymar_site.mp4" type="video/mp4">
+  <source src="abertura_neymar_site.mp4" type="video/mp4">https://chatgpt.com/s/t_6b2c820dcbc8819181821836f0c32729
   Seu navegador não suporta vídeo.
 </video>
 </script>
